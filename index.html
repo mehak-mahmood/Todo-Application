@@ -1,14 +1,19 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Todo Application</title>
 
-    <!-- CSS File Link -->
+    <!-- Part 2: CSS Styling -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Part 3: Responsive Design -->
+    <link rel="stylesheet" href="responsive.css">
+
 </head>
 
 <body>
@@ -16,7 +21,10 @@
     <div class="container">
 
         <h1>My Todo Application</h1>
-        <p class="subtitle">Organize your daily tasks easily</p>
+
+        <p class="subtitle">
+            Organize your daily tasks easily
+        </p>
 
         <!-- Add Task Form -->
         <form class="task-form">
@@ -24,24 +32,39 @@
             <h2>Add New Task</h2>
 
             <div class="form-group">
+
                 <label for="task">Task Title</label>
-                <input type="text" id="task"
-                       placeholder="Enter your task title">
+
+                <input
+                    type="text"
+                    id="task"
+                    placeholder="Enter your task title"
+                >
+
             </div>
 
             <div class="form-group">
+
                 <label for="date">Due Date</label>
+
                 <input type="date" id="date">
+
             </div>
 
             <div class="form-group">
+
                 <label for="priority">Priority</label>
 
                 <select id="priority">
+
                     <option value="Low">Low</option>
+
                     <option value="Medium">Medium</option>
+
                     <option value="High">High</option>
+
                 </select>
+
             </div>
 
             <button type="button" class="add-btn">
@@ -50,6 +73,7 @@
 
         </form>
 
+
         <!-- Task Section -->
         <div class="task-section">
 
@@ -57,27 +81,44 @@
 
             <!-- Filter Buttons -->
             <div class="filter-buttons">
-                <button type="button" class="filter-btn">All</button>
-                <button type="button" class="filter-btn">Active</button>
-                <button type="button" class="filter-btn">Completed</button>
+
+                <button type="button" class="filter-btn">
+                    All
+                </button>
+
+                <button type="button" class="filter-btn">
+                    Active
+                </button>
+
+                <button type="button" class="filter-btn">
+                    Completed
+                </button>
+
             </div>
+
 
             <!-- Task List -->
             <ul class="task-list">
 
                 <!-- Task 1 -->
                 <li class="task-item">
+
                     <input type="checkbox">
 
                     <span class="task-title">
                         Learn HTML
                     </span>
 
-                    <span class="priority-high">High</span>
+                    <span class="priority-high">
+                        High
+                    </span>
 
-                    <span class="due-date">2027-01-02</span>
+                    <span class="due-date">
+                        2027-01-02
+                    </span>
 
                     <div class="task-actions">
+
                         <button type="button" class="edit-btn">
                             Edit
                         </button>
@@ -85,22 +126,31 @@
                         <button type="button" class="delete-btn">
                             Delete
                         </button>
+
                     </div>
+
                 </li>
+
 
                 <!-- Task 2 -->
                 <li class="task-item">
+
                     <input type="checkbox">
 
                     <span class="task-title">
                         Practice CSS
                     </span>
 
-                    <span class="priority-medium">Medium</span>
+                    <span class="priority-medium">
+                        Medium
+                    </span>
 
-                    <span class="due-date">2027-01-04</span>
+                    <span class="due-date">
+                        2027-01-04
+                    </span>
 
                     <div class="task-actions">
+
                         <button type="button" class="edit-btn">
                             Edit
                         </button>
@@ -108,22 +158,31 @@
                         <button type="button" class="delete-btn">
                             Delete
                         </button>
+
                     </div>
+
                 </li>
 
-                <!-- Task 3 Completed -->
+
+                <!-- Task 3: Completed -->
                 <li class="task-item">
+
                     <input type="checkbox" checked>
 
                     <span class="task-title completed">
                         Complete Assignment
                     </span>
 
-                    <span class="priority-high">High</span>
+                    <span class="priority-high">
+                        High
+                    </span>
 
-                    <span class="due-date">2027-01-05</span>
+                    <span class="due-date">
+                        2027-01-05
+                    </span>
 
                     <div class="task-actions">
+
                         <button type="button" class="edit-btn">
                             Edit
                         </button>
@@ -131,22 +190,31 @@
                         <button type="button" class="delete-btn">
                             Delete
                         </button>
+
                     </div>
+
                 </li>
+
 
                 <!-- Task 4 -->
                 <li class="task-item">
+
                     <input type="checkbox">
 
                     <span class="task-title">
                         Learn JavaScript
                     </span>
 
-                    <span class="priority-low">Low</span>
+                    <span class="priority-low">
+                        Low
+                    </span>
 
-                    <span class="due-date">2027-01-07</span>
+                    <span class="due-date">
+                        2027-01-07
+                    </span>
 
                     <div class="task-actions">
+
                         <button type="button" class="edit-btn">
                             Edit
                         </button>
@@ -154,22 +222,31 @@
                         <button type="button" class="delete-btn">
                             Delete
                         </button>
+
                     </div>
+
                 </li>
+
 
                 <!-- Task 5 -->
                 <li class="task-item">
+
                     <input type="checkbox">
 
                     <span class="task-title">
                         Create Portfolio
                     </span>
 
-                    <span class="priority-medium">Medium</span>
+                    <span class="priority-medium">
+                        Medium
+                    </span>
 
-                    <span class="due-date">2027-01-10</span>
+                    <span class="due-date">
+                        2027-01-10
+                    </span>
 
                     <div class="task-actions">
+
                         <button type="button" class="edit-btn">
                             Edit
                         </button>
@@ -177,7 +254,9 @@
                         <button type="button" class="delete-btn">
                             Delete
                         </button>
+
                     </div>
+
                 </li>
 
             </ul>
@@ -187,4 +266,5 @@
     </div>
 
 </body>
+
 </html>
