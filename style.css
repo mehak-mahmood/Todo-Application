@@ -1,0 +1,218 @@
+
+/* =====================================
+   PART 2: TODO APPLICATION CSS STYLING
+===================================== */
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+/* Main Container */
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #34495e;
+    margin-top: 0;
+}
+
+/* Add Task Form */
+.task-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 650px;
+    margin: 20px auto 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Input Focus */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* General Buttons */
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Add Task Button */
+.add-btn {
+    background-color: #3498db;
+    color: white;
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* Task Section */
+.task-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Filter Buttons */
+.filter-buttons {
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background-color: #e9ecef;
+    color: #333;
+    margin-right: 5px;
+}
+
+.filter-btn:first-child {
+    background-color: #3498db;
+    color: white;
+}
+
+/* Task List */
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Individual Task */
+.task-item {
+    background-color: #f9fafc;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 12px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Task Checkbox */
+.task-item input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+/* Task Title */
+.task-title {
+    font-weight: 500;
+    flex: 1;
+}
+
+/* Completed Task */
+.completed {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Low Priority */
+.priority-low {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Medium Priority */
+.priority-medium {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* High Priority */
+.priority-high {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Due Date */
+.due-date {
+    color: #666;
+    font-size: 13px;
+}
+
+/* Task Action Buttons */
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Edit Button */
+.edit-btn {
+    background-color: #f39c12;
+    color: white;
+}
+
+/* Delete Button */
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+}
