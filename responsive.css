@@ -1,0 +1,132 @@
+
+/* =====================================
+   PART 3: RESPONSIVE TODO APPLICATION
+===================================== */
+
+/* Tablet Responsive Design */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .task-form {
+        max-width: 100%;
+    }
+
+    .task-section {
+        padding: 18px;
+    }
+
+    .task-item {
+        gap: 10px;
+    }
+
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 480px) {
+
+    /* Page Spacing */
+    body {
+        padding: 12px;
+    }
+
+    /* Headings */
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    /* Form Styling */
+    .task-form {
+        width: 100%;
+        padding: 18px;
+        margin: 15px 0 20px;
+    }
+
+    /* Stack Form Fields Vertically */
+    .form-group {
+        width: 100%;
+    }
+
+    .form-group label {
+        display: block;
+        width: 100%;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    select {
+        width: 100%;
+        display: block;
+    }
+
+    /* Add Task Button */
+    .add-btn {
+        width: 100%;
+        padding: 12px;
+    }
+
+    /* Task Section */
+    .task-section {
+        padding: 15px;
+    }
+
+    /* Filter Buttons */
+    .filter-buttons {
+        display: flex;
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .filter-btn {
+        flex: 1;
+        margin: 0;
+        padding: 10px 5px;
+        font-size: 13px;
+    }
+
+    /* Task Items */
+    .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    /* Task Title */
+    .task-title {
+        flex: none;
+        font-size: 14px;
+    }
+
+    /* Task Action Buttons */
+    .task-actions {
+        display: flex;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .task-actions button {
+        flex: 1;
+        padding: 10px;
+    }
+
+    /* Due Date */
+    .due-date {
+        font-size: 13px;
+    }
+
+}
